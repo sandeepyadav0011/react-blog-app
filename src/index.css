@@ -1,0 +1,14 @@
+@import "tailwindcss";
+/* @import url(https://fonts.googleapis.com/css?family=Dancing+Script); */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background-color: hsla(53, 17%, 91%, 0.998);
+}
+
+
